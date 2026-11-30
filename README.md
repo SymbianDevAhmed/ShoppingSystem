@@ -4,6 +4,12 @@
 
 ---
 
+## 🧪 Follow a purchase
+
+Open [`Main.java`](src/Main.java) to follow the demo. An `Item` supplies a unit price, `Cart` pairs each item with a quantity, and `Bill` shows line totals and the amount due. `Customer` keeps the associated carts and bills. To explore the calculation, change a quantity in the demo and run it again.
+
+---
+
 ## 📌 Project Overview
 
 The project demonstrates fundamental **Object-Oriented Programming (OOP)** concepts in Java by modeling a simple store system using four main classes:
@@ -149,12 +155,11 @@ The project demonstrates relationships between objects using class attributes an
 ```text
 ShoppingSystem/
 ├── src/
-│   └── shoppingsystem/
-│       ├── Item.java
-│       ├── Cart.java
-│       ├── Bill.java
-│       ├── Customer.java
-│       └── Main.java
+│   ├── Item.java
+│   ├── Cart.java
+│   ├── Bill.java
+│   ├── Customer.java
+│   └── Main.java
 ├── .gitignore
 ├── README.md
 └── ShoppingSystem.iml
@@ -182,9 +187,7 @@ Total Amount: 2150.0
 1. Open the project in IntelliJ IDEA.
 2. Open `Main.java`.
 3. Run the `main()` method.
-4. Add items to the shopping cart.
-5. Generate the bill.
-6. Review the calculated total in the console.
+4. Review the bill generated from the sample items in the console.
 
 ---
 
@@ -203,6 +206,6 @@ The project provides practical experience with:
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
-**Ahmed Gaber**
+**[Ahmed Gaber](https://github.com/SymbianDevAhmed)**
